@@ -25,6 +25,31 @@ body {
   flex-direction: column;
 }
 
+.code-example {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 18px;
+  margin: 30px 0;
+  text-align: left;
+  max-width: 600px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.code-example code {
+  color: #4ade80;
+  font-weight: 600;
+}
+
+.code-comment {
+  display: block;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -141,6 +166,64 @@ body {
   font-size: 14px;
 }
 
+/* Value Prop Section */
+.value-prop {
+  padding: 80px 20px;
+  background: #1a1a1a;
+  color: white;
+}
+
+.value-prop-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.value-prop h2 {
+  font-size: 42px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.comparison-card {
+  padding: 40px;
+  border-radius: 12px;
+  border: 2px solid;
+}
+
+.comparison-card.bad {
+  background: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+}
+
+.comparison-card.good {
+  background: rgba(34, 197, 94, 0.1);
+  border-color: #22c55e;
+}
+
+.comparison-card h3 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.comparison-card ul {
+  list-style: none;
+  text-align: left;
+}
+
+.comparison-card li {
+  padding: 12px 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
 /* Features Section */
 .features {
   padding: 100px 20px;
@@ -189,6 +272,43 @@ body {
   line-height: 1.6;
 }
 
+.feature-badge {
+  margin-top: 15px;
+  display: inline-block;
+  background: #667eea;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Testimonial */
+.testimonial {
+  padding: 80px 20px;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.testimonial-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.testimonial blockquote {
+  font-size: 32px;
+  font-style: italic;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.testimonial cite {
+  font-size: 18px;
+  color: #666;
+  font-style: normal;
+}
+
 /* Pricing Section */
 .pricing {
   padding: 100px 20px;
@@ -197,9 +317,124 @@ body {
 
 .pricing h2 {
   font-size: 48px;
-  margin-bottom: 60px;
+  margin-bottom: 20px;
   color: #333;
 }
+
+.pricing-subtitle {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+.pricing-simple {
+  max-width: 600px;
+  margin: 0 auto 60px;
+}
+
+.pricing-hero-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(102, 126, 234, 0.3);
+}
+
+.price-big {
+  font-size: 72px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.price-big span {
+  font-size: 28px;
+  opacity: 0.8;
+}
+
+.price-detail {
+  font-size: 18px;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.price-includes {
+  list-style: none;
+  text-align: left;
+  margin: 30px 0;
+  font-size: 18px;
+}
+
+.price-includes li {
+  padding: 10px 0;
+}
+
+.price-note {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.pricing-comparison {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+
+.pricing-comparison h3 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.pricing-comparison table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pricing-comparison th,
+.pricing-comparison td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.pricing-comparison th {
+  background: #667eea;
+  color: white;
+  font-weight: 600;
+}
+
+.pricing-comparison tr.competitor {
+  opacity: 0.6;
+}
+
+.pricing-comparison tr:first-child td {
+  font-weight: 600;
+  color: #667eea;
+}
+
+/* Final CTA */
+.final-cta {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.final-cta p {
+  font-size: 24px;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+/* Pricing Grid - Old styles kept for compatibility */
 
 .pricing-grid {
   display: grid;
