@@ -78,8 +78,8 @@ function Home() {
           <div className="feature-card">
             <div className="feature-icon">💰</div>
             <h3>Honest Pricing</h3>
-            <p>$0.10 per GB. No hidden fees. No surprise bills. Cancel anytime without talking to sales.</p>
-            <div className="feature-badge">10x cheaper than alternatives</div>
+            <p>$1 per GB/month. No hidden fees. No surprise bills. Cancel anytime without talking to sales.</p>
+            <div className="feature-badge">Still cheaper than alternatives</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">🔌</div>
@@ -164,7 +164,7 @@ function Home() {
         <p className="pricing-subtitle">No tiers. No surprises. Just pay for what you use.</p>
         <div className="pricing-simple">
           <div className="pricing-hero-card">
-            <div className="price-big">$0.10<span>/GB</span></div>
+            <div className="price-big">$1<span>/GB/month</span></div>
             <p className="price-detail">That's it. Storage and bandwidth included.</p>
             <ul className="price-includes">
               <li>✓ Unlimited requests</li>
@@ -189,7 +189,7 @@ function Home() {
             <tr>
               <td><strong>SwiftCache</strong></td>
               <td>$0</td>
-              <td>$1/mo</td>
+              <td>$10/mo</td>
               <td>30 seconds</td>
             </tr>
             <tr className="competitor">
