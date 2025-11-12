@@ -1,0 +1,218 @@
+.changelog-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.changelog-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 100px 20px 80px;
+  text-align: center;
+}
+
+.changelog-header h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+
+.changelog-header p {
+  font-size: 24px;
+  opacity: 0.9;
+}
+
+.changelog-container {
+  max-width: 900px;
+  margin: -60px auto 0;
+  padding: 0 20px 100px;
+}
+
+.changelog-entry,
+.changelog-upcoming {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 40px;
+}
+
+.changelog-upcoming {
+  opacity: 0.8;
+  border: 2px dashed #667eea;
+}
+
+.changelog-date {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: sticky;
+  top: 20px;
+  align-self: start;
+}
+
+.date-badge {
+  background: #667eea;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.date-badge.upcoming {
+  background: #ffc107;
+  color: #333;
+}
+
+.date-badge.future {
+  background: #6c757d;
+}
+
+.version-badge {
+  background: #f0f0f0;
+  color: #666;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+.changelog-content h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.changelog-section {
+  margin-bottom: 30px;
+}
+
+.changelog-section h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.changelog-section ul {
+  list-style: none;
+}
+
+.changelog-section li {
+  padding: 10px 0 10px 30px;
+  color: #666;
+  position: relative;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.changelog-section li:last-child {
+  border-bottom: none;
+}
+
+.changelog-section li::before {
+  content: '•';
+  position: absolute;
+  left: 10px;
+  color: #667eea;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.changelog-subscribe {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 60px 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.changelog-subscribe h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.changelog-subscribe p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+  margin: 0 auto 20px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.subscribe-form input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.subscribe-form button {
+  padding: 14px 30px;
+  white-space: nowrap;
+}
+
+.subscribe-note {
+  font-size: 14px;
+  color: #999;
+}
+
+.subscribe-note a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.subscribe-note a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .changelog-header h1 {
+    font-size: 36px;
+  }
+  
+  .changelog-header p {
+    font-size: 18px;
+  }
+  
+  .changelog-entry,
+  .changelog-upcoming {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 20px;
+  }
+  
+  .changelog-date {
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+  }
+  
+  .subscribe-form {
+    flex-direction: column;
+  }
+  
+  .changelog-subscribe {
+    padding: 40px 20px;
+  }
+}

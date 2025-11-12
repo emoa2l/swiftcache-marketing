@@ -1,15 +1,20 @@
 import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import './App.css';
+import Roadmap from './Roadmap';
+import Changelog from './Changelog';
 
-function App() {
+function Home() {
   return (
-    <div className="App">
+    <>
       <header className="hero">
         <nav className="navbar">
-          <div className="logo">SwiftCache</div>
+          <Link to="/" className="logo">SwiftCache</Link>
           <div className="nav-links">
             <a href="#features">Features</a>
             <a href="#pricing">Pricing</a>
+            <Link to="/roadmap">Roadmap</Link>
+            <Link to="/changelog">Changelog</Link>
             <a href="https://docs.swiftcache.io">Docs</a>
             <a href="https://dashboard.swiftcache.io" className="btn-primary">Dashboard</a>
           </div>
@@ -225,6 +230,8 @@ function App() {
             <h4>Product</h4>
             <a href="#features">Features</a>
             <a href="#pricing">Pricing</a>
+            <Link to="/roadmap">Roadmap</Link>
+            <Link to="/changelog">Changelog</Link>
             <a href="https://docs.swiftcache.io">Documentation</a>
           </div>
           <div className="footer-section">
@@ -244,7 +251,21 @@ function App() {
           <p>&copy; 2024 SwiftCache. All rights reserved.</p>
         </div>
       </footer>
-    </div>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <Router>
+      <div className="App">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/roadmap" element={<Roadmap />} />
+          <Route path="/changelog" element={<Changelog />} />
+        </Routes>
+      </div>
+    </Router>
   );
 }
 

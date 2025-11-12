@@ -66,6 +66,13 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.logo:hover {
+  opacity: 0.8;
 }
 
 .logo::before {
