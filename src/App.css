@@ -309,6 +309,130 @@ body {
   font-style: normal;
 }
 
+/* CLI Showcase */
+.cli-showcase {
+  padding: 100px 20px;
+  background: #1a1a1a;
+  color: white;
+}
+
+.cli-showcase-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cli-showcase h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cli-subtitle {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 60px;
+  opacity: 0.8;
+}
+
+.cli-demo {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.cli-window {
+  background: #0d1117;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  border: 1px solid #30363d;
+}
+
+.cli-header {
+  background: #161b22;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #30363d;
+}
+
+.cli-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.cli-dot.red { background: #ff5f56; }
+.cli-dot.yellow { background: #ffbd2e; }
+.cli-dot.green { background: #27c93f; }
+
+.cli-title {
+  margin-left: auto;
+  font-size: 13px;
+  color: #8b949e;
+}
+
+.cli-body {
+  padding: 20px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.cli-line {
+  margin-bottom: 8px;
+}
+
+.cli-prompt {
+  color: #58a6ff;
+  margin-right: 8px;
+}
+
+.cli-line.output {
+  color: #8b949e;
+  padding-left: 20px;
+}
+
+.cursor {
+  color: #58a6ff;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.cli-features h3 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.cli-features ul {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.cli-features li {
+  padding: 12px 0;
+  font-size: 16px;
+  border-bottom: 1px solid #30363d;
+}
+
+.cli-features li strong {
+  color: #58a6ff;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-weight: 600;
+}
+
+.cli-note {
+  font-size: 14px;
+  opacity: 0.6;
+  font-style: italic;
+}
+
 /* Pricing Section */
 .pricing {
   padding: 100px 20px;
@@ -588,5 +712,14 @@ body {
   
   .pricing-card.featured {
     transform: scale(1);
+  }
+  
+  .cli-demo {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .comparison-grid {
+    grid-template-columns: 1fr;
   }
 }

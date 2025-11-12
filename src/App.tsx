@@ -66,9 +66,9 @@ function App() {
         <div className="feature-grid">
           <div className="feature-card">
             <div className="feature-icon">🚀</div>
-            <h3>Instant Setup</h3>
-            <p>Get your API key, update your Redis connection string. No deployment, no infrastructure.</p>
-            <div className="feature-badge">30 seconds to live</div>
+            <h3>CLI-First Management</h3>
+            <p>Full control from your terminal. Manage cache, rotate keys, view logs - no dashboard needed.</p>
+            <div className="feature-badge">Terminal > GUI</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">💰</div>
@@ -98,6 +98,59 @@ function App() {
             I'm moving everything over."
           </blockquote>
           <cite>— Every developer who tries SwiftCache</cite>
+        </div>
+      </section>
+
+      <section className="cli-showcase">
+        <div className="cli-showcase-content">
+          <h2>Manage Everything From Your Terminal</h2>
+          <p className="cli-subtitle">Why open a dashboard when you can do it all from where you already work?</p>
+          
+          <div className="cli-demo">
+            <div className="cli-window">
+              <div className="cli-header">
+                <span className="cli-dot red"></span>
+                <span className="cli-dot yellow"></span>
+                <span className="cli-dot green"></span>
+                <span className="cli-title">terminal</span>
+              </div>
+              <div className="cli-body">
+                <div className="cli-line">
+                  <span className="cli-prompt">$</span> npx @swiftcache/cli init
+                </div>
+                <div className="cli-line output">🚀 Welcome to SwiftCache!</div>
+                <div className="cli-line output">✓ Authenticated as eric@example.com</div>
+                <div className="cli-line output">✓ Project created: my-app</div>
+                <div className="cli-line output">✓ Configuration saved to .env.local</div>
+                <div className="cli-line">&nbsp;</div>
+                <div className="cli-line">
+                  <span className="cli-prompt">$</span> npx @swiftcache/cli cache stats
+                </div>
+                <div className="cli-line output">Requests today: 1,234</div>
+                <div className="cli-line output">Cache hits: 89%</div>
+                <div className="cli-line output">Storage used: 234 MB</div>
+                <div className="cli-line">&nbsp;</div>
+                <div className="cli-line">
+                  <span className="cli-prompt">$</span> npx @swiftcache/cli logs --tail
+                </div>
+                <div className="cli-line output">[01:15:23] GET user:123 → HIT (2ms)</div>
+                <div className="cli-line output">[01:15:24] SET session:abc → OK (1ms)</div>
+                <div className="cli-line cursor">▊</div>
+              </div>
+            </div>
+            <div className="cli-features">
+              <h3>Full Management Control</h3>
+              <ul>
+                <li><strong>cache flush</strong> - Clear cache during deployments</li>
+                <li><strong>cache get/set</strong> - Debug specific keys</li>
+                <li><strong>logs --tail</strong> - Watch requests in real-time</li>
+                <li><strong>keys rotate</strong> - Rotate API keys instantly</li>
+                <li><strong>stats</strong> - Quick usage overview</li>
+                <li><strong>projects</strong> - Manage multiple projects</li>
+              </ul>
+              <p className="cli-note">Optional during setup. Dashboard still available if you prefer GUIs.</p>
+            </div>
+          </div>
         </div>
       </section>
 
