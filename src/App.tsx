@@ -85,7 +85,7 @@ function App() {
           <div className="feature-card">
             <div className="feature-icon">⚡</div>
             <h3>Actually Fast</h3>
-            <p>Global edge network with &lt;10ms p99 latency. Not "cloud fast." Actually fast.</p>
+            <p>Optimized Redis protocol with connection pooling. Built for performance, not just promises.</p>
             <div className="feature-badge">Measured, not marketed</div>
           </div>
         </div>
