@@ -73,7 +73,7 @@ function Home() {
             <div className="feature-icon">🚀</div>
             <h3>CLI-First Management</h3>
             <p>Full control from your terminal. Manage cache, rotate keys, view logs - no dashboard needed.</p>
-            <div className="feature-badge">Terminal > GUI</div>
+            <div className="feature-badge">Terminal &gt; GUI</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">💰</div>
