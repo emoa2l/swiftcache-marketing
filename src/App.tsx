@@ -18,18 +18,18 @@ function App() {
         <div className="hero-content">
           <h1>Redis Caching That Actually Works</h1>
           <p className="subtitle">
-            One command. Zero configuration. Production-ready in 30 seconds. 
-            While others give you infrastructure, we give you results.
+            Drop-in Redis proxy with automatic usage tracking and rate limiting. 
+            Change your connection string. That's it.
           </p>
           <div className="code-example">
-            <code>$ npx swiftcache deploy</code>
-            <span className="code-comment">// That's it. You're live.</span>
+            <code>redis://your-key@proxy.swiftcache.io:6379</code>
+            <span className="code-comment">// Use it like any Redis server</span>
           </div>
           <div className="cta-buttons">
             <a href="https://dashboard.swiftcache.io" className="btn-large btn-primary">Get Started Free</a>
-            <a href="#features" className="btn-large btn-secondary">See How It's Different</a>
+            <a href="#features" className="btn-large btn-secondary">See How It Works</a>
           </div>
-          <p className="hero-note">Free tier available • No credit card required • No PhD needed</p>
+          <p className="hero-note">Free tier available • No credit card required • No SDK needed</p>
         </div>
       </header>
 
@@ -66,9 +66,9 @@ function App() {
         <div className="feature-grid">
           <div className="feature-card">
             <div className="feature-icon">🚀</div>
-            <h3>Deploy in Seconds</h3>
-            <p>Not minutes. Not hours. Literally 30 seconds from signup to production cache.</p>
-            <div className="feature-badge">No other service is this fast</div>
+            <h3>Instant Setup</h3>
+            <p>Get your API key, update your Redis connection string. No deployment, no infrastructure.</p>
+            <div className="feature-badge">30 seconds to live</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">💰</div>
@@ -78,9 +78,9 @@ function App() {
           </div>
           <div className="feature-card">
             <div className="feature-icon">🔌</div>
-            <h3>Drop-in Replacement</h3>
-            <p>Works with your existing Redis code. No SDK. No library. Just change the connection string.</p>
-            <div className="feature-badge">Zero code changes</div>
+            <h3>Drop-in Redis Proxy</h3>
+            <p>Works with any Redis client. Built-in usage tracking and rate limiting. Zero code changes.</p>
+            <div className="feature-badge">Standard Redis protocol</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">⚡</div>
