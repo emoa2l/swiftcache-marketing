@@ -2,13 +2,29 @@
   <!-- Background circle -->
   <circle cx="100" cy="100" r="90" fill="url(#gradient1)"/>
   
-  <!-- Lightning bolt -->
-  <path d="M120 40 L80 100 L100 100 L70 160 L110 100 L90 100 Z" fill="white" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Cache/Database icon (cylinder stacks) -->
+  <g opacity="0.3">
+    <!-- Top cylinder -->
+    <ellipse cx="100" cy="70" rx="35" ry="12" fill="white"/>
+    <rect x="65" y="70" width="70" height="15" fill="white"/>
+    <ellipse cx="100" cy="85" rx="35" ry="12" fill="white"/>
+    
+    <!-- Middle cylinder -->
+    <rect x="65" y="85" width="70" height="15" fill="white"/>
+    <ellipse cx="100" cy="100" rx="35" ry="12" fill="white"/>
+    
+    <!-- Bottom cylinder -->
+    <rect x="65" y="100" width="70" height="15" fill="white"/>
+    <ellipse cx="100" cy="115" rx="35" ry="12" fill="white"/>
+  </g>
+  
+  <!-- Lightning bolt (in front) -->
+  <path d="M115 50 L85 95 L100 95 L75 145 L105 100 L90 100 Z" fill="white" stroke="white" stroke-width="3" stroke-linejoin="round"/>
   
   <!-- Speed lines -->
-  <line x1="140" y1="60" x2="160" y2="50" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
-  <line x1="145" y1="80" x2="170" y2="75" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
-  <line x1="140" y1="100" x2="175" y2="100" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="140" y1="60" x2="160" y2="50" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="145" y1="80" x2="170" y2="75" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <line x1="145" y1="100" x2="175" y2="100" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
   
   <!-- Gradient definition -->
   <defs>
