@@ -1,0 +1,20 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#gradient1)"/>
+  
+  <!-- Lightning bolt -->
+  <path d="M120 40 L80 100 L100 100 L70 160 L110 100 L90 100 Z" fill="white" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+  
+  <!-- Speed lines -->
+  <line x1="140" y1="60" x2="160" y2="50" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="145" y1="80" x2="170" y2="75" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <line x1="140" y1="100" x2="175" y2="100" stroke="white" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+</svg>
