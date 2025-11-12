@@ -11,7 +11,7 @@ function App() {
             <a href="#features">Features</a>
             <a href="#pricing">Pricing</a>
             <a href="https://docs.swiftcache.io">Docs</a>
-            <a href="https://dashboard.swiftcache.io" className="btn-primary">Get Started</a>
+            <a href="https://dashboard.swiftcache.io" className="btn-primary">Dashboard</a>
           </div>
         </nav>
         
@@ -21,10 +21,10 @@ function App() {
             Deploy a production-ready Redis cache in seconds. Scale effortlessly. Pay only for what you use.
           </p>
           <div className="cta-buttons">
-            <a href="https://dashboard.swiftcache.io" className="btn-large btn-primary">Start Free Trial</a>
+            <a href="https://dashboard.swiftcache.io" className="btn-large btn-primary">Get Started Free</a>
             <a href="#features" className="btn-large btn-secondary">Learn More</a>
           </div>
-          <p className="hero-note">No credit card required • 14-day free trial</p>
+          <p className="hero-note">Free tier available • No credit card required</p>
         </div>
       </header>
 
