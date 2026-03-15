@@ -10,22 +10,10 @@ function Roadmap() {
       </header>
 
       <div className="roadmap-container">
-        <section className="roadmap-phase completed">
-          <div className="phase-badge">✅ Completed</div>
-          <h2>Phase 0: Foundation</h2>
-          <p className="phase-description">Building the core infrastructure</p>
-          <ul className="roadmap-items">
-            <li className="completed">Redis proxy service with usage tracking</li>
-            <li className="completed">Rate limiting and command interception</li>
-            <li className="completed">Basic authentication via API keys</li>
-            <li className="completed">Marketing website launch</li>
-          </ul>
-        </section>
-
         <section className="roadmap-phase in-progress">
           <div className="phase-badge">🚧 In Progress</div>
           <h2>Phase 1: MVP</h2>
-          <p className="phase-description">Getting to first 100 users · ETA: 2-3 weeks</p>
+          <p className="phase-description">Getting to first 100 users · ETA: Q4 2024</p>
           <ul className="roadmap-items">
             <li className="in-progress">User authentication (GitHub/Google OAuth)</li>
             <li className="in-progress">Dashboard with project management</li>
@@ -38,8 +26,8 @@ function Roadmap() {
 
         <section className="roadmap-phase planned">
           <div className="phase-badge">📋 Planned</div>
-          <h2>Phase 2: CLI Magic</h2>
-          <p className="phase-description">One-line setup with full management · ETA: Q1 2025</p>
+          <h2>Phase 2: CLI Magic & Global Deployment</h2>
+          <p className="phase-description">One-line setup with automatic regional deployment · ETA: Q1 2025</p>
           <ul className="roadmap-items">
             <li>
               <strong>@swiftcache/cli</strong> - Terminal-first management
@@ -52,6 +40,15 @@ function Roadmap() {
                 <li>Usage statistics</li>
               </ul>
             </li>
+            <li>
+              <strong>Smart Regional Deployment</strong>
+              <ul className="sub-items">
+                <li>Detect user's region on signup</li>
+                <li>Auto-deploy Redis instance in closest region</li>
+                <li>If no presence in region: deploy on-demand</li>
+                <li>Seamless multi-region scaling</li>
+              </ul>
+            </li>
             <li>Dashboard OAuth pages for CLI auth</li>
             <li>API endpoints for CLI operations</li>
           </ul>
@@ -62,8 +59,9 @@ function Roadmap() {
           <h2>Phase 3: Scale & Polish</h2>
           <p className="phase-description">Production-ready at scale · ETA: Q2 2025</p>
           <ul className="roadmap-items">
-            <li>Global edge caching</li>
+            <li>Global edge caching with automatic regional failover</li>
             <li>Redis cluster support</li>
+            <li>Multi-region replication</li>
             <li>Grafana dashboards</li>
             <li>Sentry error tracking</li>
             <li>Comprehensive documentation</li>

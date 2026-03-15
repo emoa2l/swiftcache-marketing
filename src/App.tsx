@@ -16,7 +16,7 @@ function Home() {
             <Link to="/roadmap">Roadmap</Link>
             <Link to="/changelog">Changelog</Link>
             <a href="https://docs.swiftcache.io">Docs</a>
-            <a href="https://dashboard.swiftcache.io" className="btn-primary">Dashboard</a>
+            <a href="https://app.swiftcache.io" className="btn-primary" style={{display: 'inline-block'}}>Dashboard</a>
           </div>
         </nav>
         
@@ -31,7 +31,7 @@ function Home() {
             <span className="code-comment">// Use it like any Redis server</span>
           </div>
           <div className="cta-buttons">
-            <a href="https://dashboard.swiftcache.io" className="btn-large btn-primary">Get Started Free</a>
+            <a href="https://app.swiftcache.io" className="btn-large btn-primary">Get Started Free</a>
             <a href="#features" className="btn-large btn-secondary">See How It Works</a>
           </div>
           <p className="hero-note">Free tier available • No credit card required • No SDK needed</p>
@@ -78,8 +78,8 @@ function Home() {
           <div className="feature-card">
             <div className="feature-icon">💰</div>
             <h3>Honest Pricing</h3>
-            <p>$39 for 10GB/month. No hidden fees. No surprise bills. Cancel anytime without talking to sales.</p>
-            <div className="feature-badge">3-4x cheaper than alternatives</div>
+            <p>Start free. $29/month for dedicated instances. No hidden fees. No surprise bills. Cancel anytime.</p>
+            <div className="feature-badge">Free tier • No credit card</div>
           </div>
           <div className="feature-card">
             <div className="feature-icon">🔌</div>
@@ -92,6 +92,12 @@ function Home() {
             <h3>Actually Fast</h3>
             <p>Optimized Redis protocol with connection pooling. Built for performance, not just promises.</p>
             <div className="feature-badge">Measured, not marketed</div>
+          </div>
+          <div className="feature-card">
+            <div className="feature-icon">🌍</div>
+            <h3>Multi-Region Deployment</h3>
+            <p>Deploy in 6 AWS regions worldwide. Lower latency for global users. Data residency compliance built-in.</p>
+            <div className="feature-badge">6 regions available</div>
           </div>
         </div>
       </section>
@@ -161,63 +167,80 @@ function Home() {
 
       <section id="pricing" className="pricing">
         <h2>Pricing That Makes Sense</h2>
-        <p className="pricing-subtitle">No tiers. No surprises. Just pay for what you use.</p>
-        <div className="pricing-simple">
-          <div className="pricing-hero-card">
-            <div className="price-big">$39<span>/10GB/month</span></div>
-            <p className="price-detail">That's it. Storage and bandwidth included.</p>
-            <ul className="price-includes">
-              <li>✓ Unlimited requests</li>
-              <li>✓ Global CDN</li>
-              <li>✓ Real-time analytics</li>
-              <li>✓ 99.99% uptime SLA</li>
-              <li>✓ 24/7 support</li>
+        <p className="pricing-subtitle">Start free, scale globally</p>
+
+        <div className="pricing-tiers">
+          {/* Free Tier */}
+          <div className="pricing-card">
+            <h3>Free</h3>
+            <div className="price">$0<span>/month</span></div>
+            <p className="tier-description">Perfect for development and testing</p>
+            <ul className="tier-features">
+              <li>✓ Up to 50MB storage</li>
+              <li>✓ 25 concurrent connections</li>
+              <li>✓ 10K commands/day</li>
+              <li>✓ <strong>Shared infrastructure</strong></li>
+              <li>✓ <strong>Key-based isolation</strong></li>
+              <li>✓ Community support</li>
+              <li>✓ 1 region available</li>
             </ul>
-            <a href="https://dashboard.swiftcache.io" className="btn-primary btn-large">Start Free</a>
-            <p className="price-note">First 1GB free every month</p>
+            <a href="https://app.swiftcache.io" className="btn-secondary">Start Free</a>
+          </div>
+
+          {/* Starter Tier - POPULAR */}
+          <div className="pricing-card popular">
+            <div className="popular-badge">Most Popular</div>
+            <h3>Starter</h3>
+            <div className="price">$29<span>/month</span></div>
+            <p className="tier-description">Dedicated instance, no noisy neighbors</p>
+            <ul className="tier-features">
+              <li>✓ Up to 256MB storage</li>
+              <li>✓ 100 concurrent connections</li>
+              <li>✓ 100K commands/day</li>
+              <li>✓ <strong>Dedicated infrastructure</strong></li>
+              <li>✓ Daily backups</li>
+              <li>✓ Email support (48hr SLA)</li>
+              <li>✓ Up to 3 instances</li>
+              <li>✓ <strong>Multi-region support (6 regions)</strong></li>
+              <li>✓ 99.9% uptime SLA</li>
+            </ul>
+            <a href="https://app.swiftcache.io" className="btn-primary">Get Started</a>
+          </div>
+
+          {/* Pro Tier */}
+          <div className="pricing-card">
+            <h3>Pro</h3>
+            <div className="price">$99<span>/month</span></div>
+            <p className="tier-description">For production workloads</p>
+            <ul className="tier-features">
+              <li>✓ Up to 2GB storage</li>
+              <li>✓ 500 concurrent connections</li>
+              <li>✓ 10M commands/day</li>
+              <li>✓ <strong>Dedicated infrastructure</strong></li>
+              <li>✓ Hourly backups</li>
+              <li>✓ High availability</li>
+              <li>✓ Priority support</li>
+              <li>✓ Up to 10 instances</li>
+              <li>✓ <strong>Multi-region support (6 regions)</strong></li>
+              <li>✓ Custom domains</li>
+              <li>✓ 99.99% uptime SLA</li>
+            </ul>
+            <a href="https://app.swiftcache.io" className="btn-secondary">Get Started</a>
           </div>
         </div>
-        <div className="pricing-comparison">
-          <h3>Compare to Others</h3>
-          <table>
-            <tr>
-              <th>Provider</th>
-              <th>1GB Cache</th>
-              <th>10GB Cache</th>
-              <th>Setup Time</th>
-            </tr>
-            <tr>
-              <td><strong>SwiftCache</strong></td>
-              <td>$0</td>
-              <td>$39/mo</td>
-              <td>30 seconds</td>
-            </tr>
-            <tr className="competitor">
-              <td>AWS ElastiCache</td>
-              <td>$15/mo</td>
-              <td>$150/mo</td>
-              <td>15 minutes</td>
-            </tr>
-            <tr className="competitor">
-              <td>Redis Cloud</td>
-              <td>$10/mo</td>
-              <td>$100/mo</td>
-              <td>5 minutes</td>
-            </tr>
-            <tr className="competitor">
-              <td>Upstash</td>
-              <td>$5/mo</td>
-              <td>$50/mo</td>
-              <td>2 minutes</td>
-            </tr>
-          </table>
+
+        {/* Multi-Region Callout */}
+        <div className="region-callout">
+          <h3>🌍 Deploy Globally with Multi-Region Support</h3>
+          <p>Available regions: US East, US West, EU West, EU Central, Asia Pacific (Singapore & Tokyo)</p>
+          <p>Starter & Pro plans can deploy in multiple regions for lower latency worldwide.</p>
         </div>
       </section>
 
       <section className="final-cta">
         <h2>Stop Configuring. Start Shipping.</h2>
         <p>Join developers who chose simplicity over complexity.</p>
-        <a href="https://dashboard.swiftcache.io" className="btn-large btn-primary">Deploy Your First Cache Now</a>
+        <a href="https://app.swiftcache.io" className="btn-large btn-primary">Deploy Your First Cache Now</a>
       </section>
 
       <footer className="footer">

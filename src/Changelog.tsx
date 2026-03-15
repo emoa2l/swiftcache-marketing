@@ -91,7 +91,7 @@ function Changelog() {
           <div className="changelog-content">
             <h2>Dashboard & API (In Progress)</h2>
             <div className="changelog-section">
-              <h3>🎯 Planned</h3>
+              <h3>🎯 Planned - Q4 2024</h3>
               <ul>
                 <li>Next.js dashboard with dark mode</li>
                 <li>GitHub/Google OAuth authentication</li>
@@ -119,7 +119,7 @@ function Changelog() {
             <span className="version-badge">v1.0.0</span>
           </div>
           <div className="changelog-content">
-            <h2>CLI Magic & Public Launch</h2>
+            <h2>CLI Magic & Auto-Regional Deployment</h2>
             <div className="changelog-section">
               <h3>🎪 CLI Package</h3>
               <ul>
@@ -132,7 +132,16 @@ function Changelog() {
               </ul>
             </div>
             <div className="changelog-section">
-              <h3>🎉 Launch</h3>
+              <h3>🌍 Smart Regional Deployment</h3>
+              <ul>
+                <li>Auto-detect user's region on signup</li>
+                <li>Deploy Redis instance in closest region</li>
+                <li>On-demand regional deployment if not present</li>
+                <li>Multi-region support out of the box</li>
+              </ul>
+            </div>
+            <div className="changelog-section">
+              <h3>🎉 Public Launch</h3>
               <ul>
                 <li>Public beta release</li>
                 <li>Documentation site</li>
